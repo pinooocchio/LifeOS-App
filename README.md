@@ -4,7 +4,7 @@
   <p><strong>Offline-first Android finance manager with automatic Bangladeshi receipt scanning &amp; cloud backup.</strong></p>
 
   <p>
-    <a href="https://expo.dev/artifacts/eas/3Yf0iJK4yjFRZAf4CKDc1JIPCTUjlRopxIpnmtC-JfE.apk">
+    <a href="https://expo.dev/artifacts/eas/Q9UDR1xdCa-jhUutSf6p-aMbBMsICQ28ptqVoNdpvXM.apk">
       <strong>Download Latest Android APK (v1.0.0)</strong>
     </a>
     &nbsp;•&nbsp;
@@ -27,7 +27,7 @@
 
 ## How to Install on Android
 
-1. Tap **[Download Latest Android APK (v1.0.0)](https://expo.dev/artifacts/eas/3Yf0iJK4yjFRZAf4CKDc1JIPCTUjlRopxIpnmtC-JfE.apk)** on your Android phone.
+1. Tap **[Download Latest Android APK (v1.0.0)](https://expo.dev/artifacts/eas/Q9UDR1xdCa-jhUutSf6p-aMbBMsICQ28ptqVoNdpvXM.apk)** on your Android phone.
 2. Open the downloaded `.apk` file.
 3. If Android asks *"Install unknown apps"*, tap **Settings → Allow from this source → Install**.
 4. Open **LifeOS** and create your private account.
